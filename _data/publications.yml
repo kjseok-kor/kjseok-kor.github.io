@@ -85,7 +85,7 @@
   venue: "IEEE Wireless Communications Letters, 2026"
   year: 2026
   status: published
-  paper: ""
+  paper: https://doi.org/10.1109/LWC.2026.3730544
 
 - title: "ComplexRep: Integrating Learned Representations to Enhance Complex-valued Data Transparency"
   authors: "Jongseok Kim, Woonggyu Min, Juyeop Kim, Ohyun Jo*"
