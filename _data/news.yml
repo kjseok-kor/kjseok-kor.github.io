@@ -6,6 +6,14 @@
 #   text  : may contain HTML links
 
 - year: 2026
+  month: Nov
+  type: publication
+  text: "PLAF accepted to <em>ACM SAC 2027</em>."
+- year: 2026
+  month: Nov
+  type: publication
+  text: "PReCoD accepted to <em>AAAI-27 Student Abstracts</em>."
+- year: 2026
   month: Aug
   type: activity
   text: "Joined the Spatial Content Research Division at <a href=\"https://www.etri.re.kr/eng/main/main.etri\">ETRI</a> as a post-master's researcher."

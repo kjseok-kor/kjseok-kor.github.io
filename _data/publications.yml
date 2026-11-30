@@ -52,14 +52,23 @@
   status: under_review
   review: Under Review
 
-- title: "Title withheld (double-blind review)"
+# ---------- Published ----------
+
+- title: "PLAF: Plateau-Aware Feature-Guided Augmentation for Imbalance Mitigation and Feature Reduction in Clinical Data"
   authors: "Seongae Kang, Jongseok Kim, Jee Hyun Kim, Yuhan Lee, Ohyun Jo*"
   abbr: ACM SAC
   venue: "ACM SAC 2027"
-  status: under_review
-  review: Under Review
+  year: 2027
+  status: published
+  paper: ""
 
-# ---------- Published ----------
+- title: "PReCoD: Prior Learning for Restoration of Complex-Valued Sequence Signals via Complex-Domain Diffusion Model (Student Abstract)"
+  authors: "Jonghwan Shin, Jongseok Kim, Ohyun Jo*"
+  abbr: AAAI
+  venue: "AAAI 2027"
+  year: 2027
+  status: published
+  paper: ""
 
 - title: "LeMoF: Level-guided Multimodal Fusion for Heterogeneous Clinical Data"
   authors: "Jongseok Kim†, Seongae Kang†, Jonghwan Shin, Yuhan Lee, Ohyun Jo*"
