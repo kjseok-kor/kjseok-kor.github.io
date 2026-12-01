@@ -24,8 +24,8 @@
   status: under_review
   review: Major Revision
 
-- title: "Title withheld (double-blind review)"
-  authors: "Jongseok Kim†, Byunghyuk Youn†, Ohyun Jo*"
+- title: "TRiDo: Spatio-Temporal Representation Optimization for Efficient Complex-Valued Sequential Learning"
+  authors: "Jongseok Kim†, Byunghyuk Youn†, Jonghwan Shin, Ohyun Jo*"
   abbr: TMC
   venue: "IEEE Transactions on Mobile Computing"
   status: under_review
