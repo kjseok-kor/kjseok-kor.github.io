@@ -8,8 +8,19 @@
     return VIEWS.indexOf(v) >= 0 ? v : 'cover';
   }
 
+  var firstApply = true;
+
+  /* Count each view switch as its own page in GoatCounter (the first load is counted by count.js itself). */
+  function track() {
+    if (firstApply) { firstApply = false; return; }
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: location.pathname + location.hash });
+    }
+  }
+
   function apply() {
     var v = currentView();
+    track();
     root.setAttribute('data-view', v);
     var links = document.querySelectorAll('[data-nav]');
     for (var i = 0; i < links.length; i++) {

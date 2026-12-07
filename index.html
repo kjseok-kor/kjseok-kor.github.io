@@ -135,7 +135,7 @@ layout: default
     <section class="page" data-page="cv" aria-labelledby="h-cv">
       <div class="cv-head">
         <h2 id="h-cv" class="page-title">CV</h2>
-        {%- if prof.cv_pdf %}<a class="btn" href="{{ prof.cv_pdf | relative_url }}" target="_blank" rel="noopener">Download PDF</a>{% endif %}
+        {%- if prof.cv_pdf %}<a class="btn" href="{{ prof.cv_pdf | relative_url }}" target="_blank" rel="noopener" data-goatcounter-click="cv-pdf-download" data-goatcounter-title="CV PDF download">Download PDF</a>{% endif %}
       </div>
       {% include cv-section.html heading="Experience" entries=site.data.cv.experience %}
       {% include cv-section.html heading="Education" entries=site.data.cv.education %}

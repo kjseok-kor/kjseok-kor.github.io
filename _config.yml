@@ -7,6 +7,9 @@ url: "https://kjseok-kor.github.io"
 baseurl: ""
 lang: en
 
+# GoatCounter site code for visitor statistics (https://kjseok-kor.goatcounter.com). Remove to disable.
+goatcounter: kjseok-kor
+
 markdown: kramdown
 
 exclude:

@@ -33,5 +33,11 @@
 <body>
   {{ content }}
   <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {%- if site.goatcounter %}
+  <!-- Visitor statistics (GoatCounter, no cookies). The #about, #publications ... views are counted as separate pages. -->
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count"
+          data-goatcounter-settings='{"allow_frag": true}'
+          async src="https://gc.zgo.at/count.js"></script>
+  {%- endif %}
 </body>
 </html>
