@@ -55,6 +55,12 @@ awards:
     title: "<strong>Outstanding Graduate Researcher Award</strong>, Chungbuk National University"
     detail: Awarded annually to one graduate student in the Department of Computer Science
 
+service:
+  - when: "2027"
+    title: "<strong>Program Committee Member</strong>, ACM/SIGAPP Symposium on Applied Computing (SAC 2027)"
+  - when: "2026"
+    title: "<strong>Program Committee Member</strong>, ACM International Conference on Information and Knowledge Management (CIKM 2026)"
+
 patents:
   - when: "2026"
     title: "<strong>Method and Apparatus for Constructing a Training Dataset Comprising Text Annotations and Parametric CAD Code, Grounded in Target-Domain Shape Samples</strong>"
