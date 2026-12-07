@@ -58,8 +58,10 @@ awards:
 service:
   - when: "2027"
     title: "<strong>Program Committee Member</strong>, ACM/SIGAPP Symposium on Applied Computing (SAC 2027)"
+    detail: Machine Learning and its Applications track
   - when: "2026"
     title: "<strong>Program Committee Member</strong>, ACM International Conference on Information and Knowledge Management (CIKM 2026)"
+    detail: Full Research Papers track
 
 patents:
   - when: "2026"
