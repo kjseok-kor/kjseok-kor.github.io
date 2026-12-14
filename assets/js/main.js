@@ -20,7 +20,6 @@
 
   function apply() {
     var v = currentView();
-    track();
     root.setAttribute('data-view', v);
     var links = document.querySelectorAll('[data-nav]');
     for (var i = 0; i < links.length; i++) {
@@ -31,6 +30,7 @@
       ? document.querySelector('.name').textContent.trim()
       : document.querySelector('.name').textContent.trim() + ' · ' + v.charAt(0).toUpperCase() + v.slice(1);
     window.scrollTo(0, 0);
+    track();   /* after the title is updated, so each view is recorded with its own title */
   }
 
   /* "#" (the name link) should return to the cover without leaving a bare "#" in the URL. */
