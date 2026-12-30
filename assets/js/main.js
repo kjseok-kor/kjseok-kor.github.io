@@ -42,11 +42,40 @@
     apply();
   });
 
-  /* GoatCounter reads #toggle-goatcounter only on a full page load, so reload when it is typed into an open tab. */
+  /* Owner opt-out: open /#toggle-stats to stop (or resume) counting your own visits in this browser.
+     It sets the same localStorage flag GoatCounter's count.js checks (skipgc), and shows the result on the page. */
+  function showToast(msg) {
+    var t = document.createElement('div');
+    t.className = 'toast';
+    t.setAttribute('role', 'status');
+    t.textContent = msg;
+    document.body.appendChild(t);
+    setTimeout(function () { t.classList.add('toast-hide'); }, 6000);
+    setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 6600);
+  }
+
+  function handleToggle() {
+    if (location.hash !== '#toggle-stats') return false;
+    try {
+      var wasOff = localStorage.getItem('skipgc') === 't';
+      if (wasOff) localStorage.removeItem('skipgc');
+      else localStorage.setItem('skipgc', 't');
+      showToast(wasOff
+        ? 'Visit counting is ON again in this browser.'
+        : 'Visit counting is OFF in this browser. Open this link again to turn it back on.');
+    } catch (e) {
+      showToast('This browser blocks site storage, so the setting could not be changed.');
+    }
+    history.replaceState(null, '', location.pathname + location.search);
+    return true;
+  }
+
   window.addEventListener('hashchange', function () {
     if (location.hash === '#toggle-goatcounter') { location.reload(); return; }
+    handleToggle();
     apply();
   });
   window.addEventListener('popstate', apply);
+  handleToggle();
   apply();
 })();

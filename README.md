@@ -2,7 +2,9 @@
 
 Personal academic homepage of Jongseok Kim, served at https://kjseok-kor.github.io.
 
-GitHub Pages builds it with Jekyll automatically. Push to the default branch and it is live in a minute or two
+GitHub Pages builds it with Jekyll automatically.
+
+To stop counting your own visits in GoatCounter, open https://kjseok-kor.github.io/#toggle-stats once in each browser you use (open it again to turn counting back on). Push to the default branch and it is live in a minute or two
 (Settings → Pages → "Deploy from a branch", branch `main`, folder `/ (root)`).
 
 ## Where to edit

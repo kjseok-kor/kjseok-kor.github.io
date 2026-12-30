@@ -465,6 +465,25 @@ html.js[data-view="cover"] .content > * { display: none; }
   html.js[data-view="cover"] .content { display: none; }
 }
 
+/* Small notice used by the #toggle-stats switch */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  max-width: min(560px, calc(100vw - 32px));
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: #1d2b33;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .25);
+  z-index: 1000;
+  transition: opacity .5s ease;
+}
+.toast-hide { opacity: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
