@@ -42,7 +42,11 @@
     apply();
   });
 
-  window.addEventListener('hashchange', apply);
+  /* GoatCounter reads #toggle-goatcounter only on a full page load, so reload when it is typed into an open tab. */
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#toggle-goatcounter') { location.reload(); return; }
+    apply();
+  });
   window.addEventListener('popstate', apply);
   apply();
 })();
